@@ -8,7 +8,7 @@ export default function ChatPage() {
   const [chat, setChat] = useState([]);
   const [loading, setLoading] = useState(false);
   const chatEndRef = useRef(null);
-
+  console.log("Chat messages:", chat);
   // Auto scroll
   useEffect(() => {
     if (chatEndRef.current) {
